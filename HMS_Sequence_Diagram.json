@@ -1,0 +1,331 @@
+{
+  "_type": "Project",
+  "_id": "proj_seq_01",
+  "name": "HMS Sequence Diagram - Patient Registration",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "model_seq_01",
+      "_parent": {
+        "$ref": "proj_seq_01"
+      },
+      "name": "Sequence Model",
+      "ownedElements": [
+        {
+          "_type": "UMLCollaboration",
+          "_id": "collab_seq_01",
+          "_parent": {
+            "$ref": "model_seq_01"
+          },
+          "name": "Patient Registration Collaboration",
+          "ownedElements": [
+            {
+              "_type": "UMLInteraction",
+              "_id": "inter_seq_01",
+              "_parent": {
+                "$ref": "collab_seq_01"
+              },
+              "name": "Patient Registration",
+              "participants": [
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "ll_recep",
+                  "_parent": {
+                    "$ref": "inter_seq_01"
+                  },
+                  "name": "Receptionist"
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "ll_webapp",
+                  "_parent": {
+                    "$ref": "inter_seq_01"
+                  },
+                  "name": "Web Application"
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "ll_appserv",
+                  "_parent": {
+                    "$ref": "inter_seq_01"
+                  },
+                  "name": "Application Server"
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "ll_db",
+                  "_parent": {
+                    "$ref": "inter_seq_01"
+                  },
+                  "name": "Database"
+                }
+              ],
+              "messages": [
+                {
+                  "_type": "UMLMessage",
+                  "_id": "msg_01",
+                  "_parent": {
+                    "$ref": "inter_seq_01"
+                  },
+                  "name": "1: Click \"Register Patient\"",
+                  "messageSort": "synchCall",
+                  "source": {
+                    "$ref": "ll_recep"
+                  },
+                  "target": {
+                    "$ref": "ll_webapp"
+                  }
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "msg_02",
+                  "_parent": {
+                    "$ref": "inter_seq_01"
+                  },
+                  "name": "1.1: Send Patient Details",
+                  "messageSort": "synchCall",
+                  "source": {
+                    "$ref": "ll_webapp"
+                  },
+                  "target": {
+                    "$ref": "ll_appserv"
+                  }
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "msg_03",
+                  "_parent": {
+                    "$ref": "inter_seq_01"
+                  },
+                  "name": "1.1.1: Validate & Save()",
+                  "messageSort": "synchCall",
+                  "source": {
+                    "$ref": "ll_appserv"
+                  },
+                  "target": {
+                    "$ref": "ll_db"
+                  }
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "msg_04",
+                  "_parent": {
+                    "$ref": "inter_seq_01"
+                  },
+                  "name": "1.1.2: Save Success",
+                  "messageSort": "reply",
+                  "source": {
+                    "$ref": "ll_db"
+                  },
+                  "target": {
+                    "$ref": "ll_appserv"
+                  }
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "msg_05",
+                  "_parent": {
+                    "$ref": "inter_seq_01"
+                  },
+                  "name": "1.2: Registration Success",
+                  "messageSort": "reply",
+                  "source": {
+                    "$ref": "ll_appserv"
+                  },
+                  "target": {
+                    "$ref": "ll_webapp"
+                  }
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "msg_06",
+                  "_parent": {
+                    "$ref": "inter_seq_01"
+                  },
+                  "name": "1.3: Show Success Message",
+                  "messageSort": "reply",
+                  "source": {
+                    "$ref": "ll_webapp"
+                  },
+                  "target": {
+                    "$ref": "ll_recep"
+                  }
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLSequenceDiagram",
+                  "_id": "diag_seq_01",
+                  "_parent": {
+                    "$ref": "inter_seq_01"
+                  },
+                  "name": "Sequence Diagram - Patient Registration",
+                  "ownedViews": [
+                    {
+                      "_type": "UMLSeqLifelineView",
+                      "_id": "view_ll_recep",
+                      "_parent": {
+                        "$ref": "diag_seq_01"
+                      },
+                      "model": {
+                        "$ref": "ll_recep"
+                      },
+                      "left": 80,
+                      "top": 40,
+                      "width": 130,
+                      "height": 420
+                    },
+                    {
+                      "_type": "UMLSeqLifelineView",
+                      "_id": "view_ll_webapp",
+                      "_parent": {
+                        "$ref": "diag_seq_01"
+                      },
+                      "model": {
+                        "$ref": "ll_webapp"
+                      },
+                      "left": 300,
+                      "top": 40,
+                      "width": 130,
+                      "height": 420
+                    },
+                    {
+                      "_type": "UMLSeqLifelineView",
+                      "_id": "view_ll_appserv",
+                      "_parent": {
+                        "$ref": "diag_seq_01"
+                      },
+                      "model": {
+                        "$ref": "ll_appserv"
+                      },
+                      "left": 540,
+                      "top": 40,
+                      "width": 130,
+                      "height": 420
+                    },
+                    {
+                      "_type": "UMLSeqLifelineView",
+                      "_id": "view_ll_db",
+                      "_parent": {
+                        "$ref": "diag_seq_01"
+                      },
+                      "model": {
+                        "$ref": "ll_db"
+                      },
+                      "left": 780,
+                      "top": 40,
+                      "width": 130,
+                      "height": 420
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "view_msg_01",
+                      "_parent": {
+                        "$ref": "diag_seq_01"
+                      },
+                      "model": {
+                        "$ref": "msg_01"
+                      },
+                      "tail": {
+                        "$ref": "view_ll_recep"
+                      },
+                      "head": {
+                        "$ref": "view_ll_webapp"
+                      },
+                      "points": "145:110;365:110"
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "view_msg_02",
+                      "_parent": {
+                        "$ref": "diag_seq_01"
+                      },
+                      "model": {
+                        "$ref": "msg_02"
+                      },
+                      "tail": {
+                        "$ref": "view_ll_webapp"
+                      },
+                      "head": {
+                        "$ref": "view_ll_appserv"
+                      },
+                      "points": "365:160;605:160"
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "view_msg_03",
+                      "_parent": {
+                        "$ref": "diag_seq_01"
+                      },
+                      "model": {
+                        "$ref": "msg_03"
+                      },
+                      "tail": {
+                        "$ref": "view_ll_appserv"
+                      },
+                      "head": {
+                        "$ref": "view_ll_db"
+                      },
+                      "points": "605:210;845:210"
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "view_msg_04",
+                      "_parent": {
+                        "$ref": "diag_seq_01"
+                      },
+                      "model": {
+                        "$ref": "msg_04"
+                      },
+                      "tail": {
+                        "$ref": "view_ll_db"
+                      },
+                      "head": {
+                        "$ref": "view_ll_appserv"
+                      },
+                      "points": "845:270;605:270"
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "view_msg_05",
+                      "_parent": {
+                        "$ref": "diag_seq_01"
+                      },
+                      "model": {
+                        "$ref": "msg_05"
+                      },
+                      "tail": {
+                        "$ref": "view_ll_appserv"
+                      },
+                      "head": {
+                        "$ref": "view_ll_webapp"
+                      },
+                      "points": "605:320;365:320"
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "view_msg_06",
+                      "_parent": {
+                        "$ref": "diag_seq_01"
+                      },
+                      "model": {
+                        "$ref": "msg_06"
+                      },
+                      "tail": {
+                        "$ref": "view_ll_webapp"
+                      },
+                      "head": {
+                        "$ref": "view_ll_recep"
+                      },
+                      "points": "365:370;145:370"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

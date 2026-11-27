@@ -1,0 +1,1034 @@
+{
+  "_type": "Project",
+  "_id": "proj_comp_01",
+  "name": "HMS Component Diagram",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "model_comp_01",
+      "_parent": {
+        "$ref": "proj_comp_01"
+      },
+      "name": "Component Model",
+      "ownedElements": [
+        {
+          "_type": "UMLComponentDiagram",
+          "_id": "diag_comp_01",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "HMS Component Diagram",
+          "ownedViews": [
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_browser",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_browser"
+              },
+              "left": 40,
+              "top": 40,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_mobile",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_mobile"
+              },
+              "left": 40,
+              "top": 140,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_webapp",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_webapp"
+              },
+              "left": 250,
+              "top": 80,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_apigw",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_apigw"
+              },
+              "left": 500,
+              "top": 80,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_auth",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_auth"
+              },
+              "left": 760,
+              "top": 80,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_userdb",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_userdb"
+              },
+              "left": 1020,
+              "top": 80,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_patient",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_patient"
+              },
+              "left": 120,
+              "top": 290,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_patientdb",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_patientdb"
+              },
+              "left": 120,
+              "top": 430,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_appt",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_appt"
+              },
+              "left": 330,
+              "top": 290,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_apptdb",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_apptdb"
+              },
+              "left": 330,
+              "top": 430,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_doctor",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_doctor"
+              },
+              "left": 540,
+              "top": 290,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_doctordb",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_doctordb"
+              },
+              "left": 540,
+              "top": 430,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_billing",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_billing"
+              },
+              "left": 750,
+              "top": 290,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_billingdb",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_billingdb"
+              },
+              "left": 750,
+              "top": 430,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_report",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_report"
+              },
+              "left": 960,
+              "top": 290,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_reportdb",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_reportdb"
+              },
+              "left": 960,
+              "top": 430,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_payment",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_payment"
+              },
+              "left": 670,
+              "top": 560,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_paymentdb",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_paymentdb"
+              },
+              "left": 670,
+              "top": 690,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "view_comp_paygw",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "comp_paygw"
+              },
+              "left": 960,
+              "top": 560,
+              "width": 160,
+              "height": 65
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_01",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_01"
+              },
+              "tail": {
+                "$ref": "view_comp_browser"
+              },
+              "head": {
+                "$ref": "view_comp_webapp"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_02",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_02"
+              },
+              "tail": {
+                "$ref": "view_comp_mobile"
+              },
+              "head": {
+                "$ref": "view_comp_webapp"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_03",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_03"
+              },
+              "tail": {
+                "$ref": "view_comp_webapp"
+              },
+              "head": {
+                "$ref": "view_comp_apigw"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_04",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_04"
+              },
+              "tail": {
+                "$ref": "view_comp_apigw"
+              },
+              "head": {
+                "$ref": "view_comp_auth"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_05",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_05"
+              },
+              "tail": {
+                "$ref": "view_comp_auth"
+              },
+              "head": {
+                "$ref": "view_comp_userdb"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_06",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_06"
+              },
+              "tail": {
+                "$ref": "view_comp_apigw"
+              },
+              "head": {
+                "$ref": "view_comp_patient"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_07",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_07"
+              },
+              "tail": {
+                "$ref": "view_comp_apigw"
+              },
+              "head": {
+                "$ref": "view_comp_appt"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_08",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_08"
+              },
+              "tail": {
+                "$ref": "view_comp_apigw"
+              },
+              "head": {
+                "$ref": "view_comp_doctor"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_09",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_09"
+              },
+              "tail": {
+                "$ref": "view_comp_apigw"
+              },
+              "head": {
+                "$ref": "view_comp_billing"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_10",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_10"
+              },
+              "tail": {
+                "$ref": "view_comp_apigw"
+              },
+              "head": {
+                "$ref": "view_comp_report"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_11",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_11"
+              },
+              "tail": {
+                "$ref": "view_comp_billing"
+              },
+              "head": {
+                "$ref": "view_comp_auth"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_12",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_12"
+              },
+              "tail": {
+                "$ref": "view_comp_patient"
+              },
+              "head": {
+                "$ref": "view_comp_patientdb"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_13",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_13"
+              },
+              "tail": {
+                "$ref": "view_comp_appt"
+              },
+              "head": {
+                "$ref": "view_comp_apptdb"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_14",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_14"
+              },
+              "tail": {
+                "$ref": "view_comp_doctor"
+              },
+              "head": {
+                "$ref": "view_comp_doctordb"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_15",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_15"
+              },
+              "tail": {
+                "$ref": "view_comp_billing"
+              },
+              "head": {
+                "$ref": "view_comp_billingdb"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_16",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_16"
+              },
+              "tail": {
+                "$ref": "view_comp_report"
+              },
+              "head": {
+                "$ref": "view_comp_reportdb"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_17",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_17"
+              },
+              "tail": {
+                "$ref": "view_comp_billing"
+              },
+              "head": {
+                "$ref": "view_comp_payment"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_18",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_18"
+              },
+              "tail": {
+                "$ref": "view_comp_payment"
+              },
+              "head": {
+                "$ref": "view_comp_paymentdb"
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "view_dep_comp_19",
+              "_parent": {
+                "$ref": "diag_comp_01"
+              },
+              "model": {
+                "$ref": "dep_comp_19"
+              },
+              "tail": {
+                "$ref": "view_comp_payment"
+              },
+              "head": {
+                "$ref": "view_comp_paygw"
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_browser",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Browser",
+          "stereotype": "external"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_mobile",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Mobile App",
+          "stereotype": "external"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_webapp",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Web Application",
+          "stereotype": "component"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_apigw",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "API Gateway",
+          "stereotype": "component"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_auth",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Authentication Service",
+          "stereotype": "component"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_userdb",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "User DB",
+          "stereotype": "database"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_patient",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Patient Service",
+          "stereotype": "component"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_patientdb",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Patient DB",
+          "stereotype": "database"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_appt",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Appointment Service",
+          "stereotype": "component"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_apptdb",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Appointment DB",
+          "stereotype": "database"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_doctor",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Doctor Service",
+          "stereotype": "component"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_doctordb",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Doctor DB",
+          "stereotype": "database"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_billing",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Billing Service",
+          "stereotype": "component"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_billingdb",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Billing DB",
+          "stereotype": "database"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_report",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Report Service",
+          "stereotype": "component"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_reportdb",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Report DB",
+          "stereotype": "database"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_payment",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Payment Service",
+          "stereotype": "component"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_paymentdb",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Payment DB",
+          "stereotype": "database"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "comp_paygw",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "Payment Gateway",
+          "stereotype": "external"
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_01",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "",
+          "source": {
+            "$ref": "comp_browser"
+          },
+          "target": {
+            "$ref": "comp_webapp"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_02",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "",
+          "source": {
+            "$ref": "comp_mobile"
+          },
+          "target": {
+            "$ref": "comp_webapp"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_03",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "IWebService",
+          "source": {
+            "$ref": "comp_webapp"
+          },
+          "target": {
+            "$ref": "comp_apigw"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_04",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "IAuthService",
+          "source": {
+            "$ref": "comp_apigw"
+          },
+          "target": {
+            "$ref": "comp_auth"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_05",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "IDBAccess",
+          "source": {
+            "$ref": "comp_auth"
+          },
+          "target": {
+            "$ref": "comp_userdb"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_06",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "",
+          "source": {
+            "$ref": "comp_apigw"
+          },
+          "target": {
+            "$ref": "comp_patient"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_07",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "",
+          "source": {
+            "$ref": "comp_apigw"
+          },
+          "target": {
+            "$ref": "comp_appt"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_08",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "",
+          "source": {
+            "$ref": "comp_apigw"
+          },
+          "target": {
+            "$ref": "comp_doctor"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_09",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "",
+          "source": {
+            "$ref": "comp_apigw"
+          },
+          "target": {
+            "$ref": "comp_billing"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_10",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "",
+          "source": {
+            "$ref": "comp_apigw"
+          },
+          "target": {
+            "$ref": "comp_report"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_11",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "IUserService",
+          "source": {
+            "$ref": "comp_billing"
+          },
+          "target": {
+            "$ref": "comp_auth"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_12",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "IPatientRepo",
+          "source": {
+            "$ref": "comp_patient"
+          },
+          "target": {
+            "$ref": "comp_patientdb"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_13",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "IAppointmentRepo",
+          "source": {
+            "$ref": "comp_appt"
+          },
+          "target": {
+            "$ref": "comp_apptdb"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_14",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "IDoctorRepo",
+          "source": {
+            "$ref": "comp_doctor"
+          },
+          "target": {
+            "$ref": "comp_doctordb"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_15",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "IBillingRepo",
+          "source": {
+            "$ref": "comp_billing"
+          },
+          "target": {
+            "$ref": "comp_billingdb"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_16",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "IReportRepo",
+          "source": {
+            "$ref": "comp_report"
+          },
+          "target": {
+            "$ref": "comp_reportdb"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_17",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "",
+          "source": {
+            "$ref": "comp_billing"
+          },
+          "target": {
+            "$ref": "comp_payment"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_18",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "IPaymentRepo",
+          "source": {
+            "$ref": "comp_payment"
+          },
+          "target": {
+            "$ref": "comp_paymentdb"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "dep_comp_19",
+          "_parent": {
+            "$ref": "model_comp_01"
+          },
+          "name": "IPaymentGateway",
+          "source": {
+            "$ref": "comp_payment"
+          },
+          "target": {
+            "$ref": "comp_paygw"
+          }
+        }
+      ]
+    }
+  ]
+}

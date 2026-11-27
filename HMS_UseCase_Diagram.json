@@ -1,0 +1,1455 @@
+{
+  "_type": "Project",
+  "_id": "proj_uc_01",
+  "name": "HMS Use Case Diagram",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "model_uc_01",
+      "_parent": {
+        "$ref": "proj_uc_01"
+      },
+      "name": "Use Case Model",
+      "ownedElements": [
+        {
+          "_type": "UMLUseCaseDiagram",
+          "_id": "diag_uc_01",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "HMS Use Case Diagram",
+          "ownedViews": [
+            {
+              "_type": "UMLUseCaseSubjectView",
+              "_id": "view_subj_hms_01",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "subj_hms_01"
+              },
+              "left": 240,
+              "top": 30,
+              "width": 440,
+              "height": 740
+            },
+            {
+              "_type": "UMLActorView",
+              "_id": "view_act_patient",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "act_patient"
+              },
+              "left": 60,
+              "top": 80,
+              "width": 70,
+              "height": 90
+            },
+            {
+              "_type": "UMLActorView",
+              "_id": "view_act_receptionist",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "act_receptionist"
+              },
+              "left": 60,
+              "top": 240,
+              "width": 70,
+              "height": 90
+            },
+            {
+              "_type": "UMLActorView",
+              "_id": "view_act_doctor",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "act_doctor"
+              },
+              "left": 60,
+              "top": 410,
+              "width": 70,
+              "height": 90
+            },
+            {
+              "_type": "UMLActorView",
+              "_id": "view_act_pharmacist",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "act_pharmacist"
+              },
+              "left": 60,
+              "top": 580,
+              "width": 70,
+              "height": 90
+            },
+            {
+              "_type": "UMLActorView",
+              "_id": "view_act_admin",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "act_admin"
+              },
+              "left": 780,
+              "top": 210,
+              "width": 70,
+              "height": 90
+            },
+            {
+              "_type": "UMLActorView",
+              "_id": "view_act_accountant",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "act_accountant"
+              },
+              "left": 780,
+              "top": 500,
+              "width": 70,
+              "height": 90
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "view_uc_login",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "uc_login"
+              },
+              "left": 350,
+              "top": 60,
+              "width": 220,
+              "height": 42
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "view_uc_reg",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "uc_reg"
+              },
+              "left": 350,
+              "top": 120,
+              "width": 220,
+              "height": 42
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "view_uc_appt",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "uc_appt"
+              },
+              "left": 350,
+              "top": 180,
+              "width": 220,
+              "height": 42
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "view_uc_doc",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "uc_doc"
+              },
+              "left": 350,
+              "top": 240,
+              "width": 220,
+              "height": 42
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "view_uc_rx",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "uc_rx"
+              },
+              "left": 350,
+              "top": 300,
+              "width": 220,
+              "height": 42
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "view_uc_bill",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "uc_bill"
+              },
+              "left": 350,
+              "top": 360,
+              "width": 220,
+              "height": 42
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "view_uc_pharm",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "uc_pharm"
+              },
+              "left": 350,
+              "top": 420,
+              "width": 220,
+              "height": 42
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "view_uc_pay",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "uc_pay"
+              },
+              "left": 350,
+              "top": 480,
+              "width": 220,
+              "height": 42
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "view_uc_rep",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "uc_rep"
+              },
+              "left": 350,
+              "top": 540,
+              "width": 220,
+              "height": 42
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "view_uc_users",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "uc_users"
+              },
+              "left": 350,
+              "top": 600,
+              "width": 220,
+              "height": 42
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "view_uc_settings",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "uc_settings"
+              },
+              "left": 350,
+              "top": 660,
+              "width": 220,
+              "height": 42
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_01",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_01"
+              },
+              "head": {
+                "$ref": "view_uc_login"
+              },
+              "tail": {
+                "$ref": "view_act_patient"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_02",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_02"
+              },
+              "head": {
+                "$ref": "view_uc_reg"
+              },
+              "tail": {
+                "$ref": "view_act_patient"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_03",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_03"
+              },
+              "head": {
+                "$ref": "view_uc_appt"
+              },
+              "tail": {
+                "$ref": "view_act_patient"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_04",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_04"
+              },
+              "head": {
+                "$ref": "view_uc_bill"
+              },
+              "tail": {
+                "$ref": "view_act_patient"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_05",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_05"
+              },
+              "head": {
+                "$ref": "view_uc_pay"
+              },
+              "tail": {
+                "$ref": "view_act_patient"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_06",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_06"
+              },
+              "head": {
+                "$ref": "view_uc_reg"
+              },
+              "tail": {
+                "$ref": "view_act_receptionist"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_07",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_07"
+              },
+              "head": {
+                "$ref": "view_uc_appt"
+              },
+              "tail": {
+                "$ref": "view_act_receptionist"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_08",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_08"
+              },
+              "head": {
+                "$ref": "view_uc_bill"
+              },
+              "tail": {
+                "$ref": "view_act_receptionist"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_09",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_09"
+              },
+              "head": {
+                "$ref": "view_uc_doc"
+              },
+              "tail": {
+                "$ref": "view_act_doctor"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_10",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_10"
+              },
+              "head": {
+                "$ref": "view_uc_rx"
+              },
+              "tail": {
+                "$ref": "view_act_doctor"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_11",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_11"
+              },
+              "head": {
+                "$ref": "view_uc_pharm"
+              },
+              "tail": {
+                "$ref": "view_act_pharmacist"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_12",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_12"
+              },
+              "head": {
+                "$ref": "view_uc_rep"
+              },
+              "tail": {
+                "$ref": "view_act_pharmacist"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_13",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_13"
+              },
+              "head": {
+                "$ref": "view_uc_login"
+              },
+              "tail": {
+                "$ref": "view_act_admin"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_14",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_14"
+              },
+              "head": {
+                "$ref": "view_uc_appt"
+              },
+              "tail": {
+                "$ref": "view_act_admin"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_15",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_15"
+              },
+              "head": {
+                "$ref": "view_uc_doc"
+              },
+              "tail": {
+                "$ref": "view_act_admin"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_16",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_16"
+              },
+              "head": {
+                "$ref": "view_uc_rx"
+              },
+              "tail": {
+                "$ref": "view_act_admin"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_17",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_17"
+              },
+              "head": {
+                "$ref": "view_uc_bill"
+              },
+              "tail": {
+                "$ref": "view_act_admin"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_18",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_18"
+              },
+              "head": {
+                "$ref": "view_uc_pharm"
+              },
+              "tail": {
+                "$ref": "view_act_admin"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_19",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_19"
+              },
+              "head": {
+                "$ref": "view_uc_rep"
+              },
+              "tail": {
+                "$ref": "view_act_admin"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_20",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_20"
+              },
+              "head": {
+                "$ref": "view_uc_users"
+              },
+              "tail": {
+                "$ref": "view_act_admin"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_21",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_21"
+              },
+              "head": {
+                "$ref": "view_uc_settings"
+              },
+              "tail": {
+                "$ref": "view_act_admin"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_22",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_22"
+              },
+              "head": {
+                "$ref": "view_uc_bill"
+              },
+              "tail": {
+                "$ref": "view_act_accountant"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_23",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_23"
+              },
+              "head": {
+                "$ref": "view_uc_pay"
+              },
+              "tail": {
+                "$ref": "view_act_accountant"
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "view_assoc_uc_24",
+              "_parent": {
+                "$ref": "diag_uc_01"
+              },
+              "model": {
+                "$ref": "assoc_uc_24"
+              },
+              "head": {
+                "$ref": "view_uc_rep"
+              },
+              "tail": {
+                "$ref": "view_act_accountant"
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLUseCaseSubject",
+          "_id": "subj_hms_01",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "HOSPITAL MANAGEMENT SYSTEM (Billing & Pharmacy Management)"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "act_patient",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "Patient"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "act_receptionist",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "Receptionist"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "act_doctor",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "Doctor"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "act_pharmacist",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "Pharmacist"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "act_admin",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "Administrator"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "act_accountant",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "Accountant"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "uc_login",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "User Login"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "uc_reg",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "Patient Registration"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "uc_appt",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "Appointment Scheduling"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "uc_doc",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "Doctor Management"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "uc_rx",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "Prescription Management"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "uc_bill",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "Billing Management"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "uc_pharm",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "Pharmacy Management"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "uc_pay",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "Payment Processing"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "uc_rep",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "Reports Generation"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "uc_users",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "Manage Users"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "uc_settings",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "name": "Manage System Settings"
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_01",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_01_e1",
+            "_parent": {
+              "$ref": "assoc_uc_01"
+            },
+            "reference": {
+              "$ref": "act_patient"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_01_e2",
+            "_parent": {
+              "$ref": "assoc_uc_01"
+            },
+            "reference": {
+              "$ref": "uc_login"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_02",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_02_e1",
+            "_parent": {
+              "$ref": "assoc_uc_02"
+            },
+            "reference": {
+              "$ref": "act_patient"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_02_e2",
+            "_parent": {
+              "$ref": "assoc_uc_02"
+            },
+            "reference": {
+              "$ref": "uc_reg"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_03",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_03_e1",
+            "_parent": {
+              "$ref": "assoc_uc_03"
+            },
+            "reference": {
+              "$ref": "act_patient"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_03_e2",
+            "_parent": {
+              "$ref": "assoc_uc_03"
+            },
+            "reference": {
+              "$ref": "uc_appt"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_04",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_04_e1",
+            "_parent": {
+              "$ref": "assoc_uc_04"
+            },
+            "reference": {
+              "$ref": "act_patient"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_04_e2",
+            "_parent": {
+              "$ref": "assoc_uc_04"
+            },
+            "reference": {
+              "$ref": "uc_bill"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_05",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_05_e1",
+            "_parent": {
+              "$ref": "assoc_uc_05"
+            },
+            "reference": {
+              "$ref": "act_patient"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_05_e2",
+            "_parent": {
+              "$ref": "assoc_uc_05"
+            },
+            "reference": {
+              "$ref": "uc_pay"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_06",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_06_e1",
+            "_parent": {
+              "$ref": "assoc_uc_06"
+            },
+            "reference": {
+              "$ref": "act_receptionist"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_06_e2",
+            "_parent": {
+              "$ref": "assoc_uc_06"
+            },
+            "reference": {
+              "$ref": "uc_reg"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_07",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_07_e1",
+            "_parent": {
+              "$ref": "assoc_uc_07"
+            },
+            "reference": {
+              "$ref": "act_receptionist"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_07_e2",
+            "_parent": {
+              "$ref": "assoc_uc_07"
+            },
+            "reference": {
+              "$ref": "uc_appt"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_08",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_08_e1",
+            "_parent": {
+              "$ref": "assoc_uc_08"
+            },
+            "reference": {
+              "$ref": "act_receptionist"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_08_e2",
+            "_parent": {
+              "$ref": "assoc_uc_08"
+            },
+            "reference": {
+              "$ref": "uc_bill"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_09",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_09_e1",
+            "_parent": {
+              "$ref": "assoc_uc_09"
+            },
+            "reference": {
+              "$ref": "act_doctor"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_09_e2",
+            "_parent": {
+              "$ref": "assoc_uc_09"
+            },
+            "reference": {
+              "$ref": "uc_doc"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_10",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_10_e1",
+            "_parent": {
+              "$ref": "assoc_uc_10"
+            },
+            "reference": {
+              "$ref": "act_doctor"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_10_e2",
+            "_parent": {
+              "$ref": "assoc_uc_10"
+            },
+            "reference": {
+              "$ref": "uc_rx"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_11",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_11_e1",
+            "_parent": {
+              "$ref": "assoc_uc_11"
+            },
+            "reference": {
+              "$ref": "act_pharmacist"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_11_e2",
+            "_parent": {
+              "$ref": "assoc_uc_11"
+            },
+            "reference": {
+              "$ref": "uc_pharm"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_12",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_12_e1",
+            "_parent": {
+              "$ref": "assoc_uc_12"
+            },
+            "reference": {
+              "$ref": "act_pharmacist"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_12_e2",
+            "_parent": {
+              "$ref": "assoc_uc_12"
+            },
+            "reference": {
+              "$ref": "uc_rep"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_13",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_13_e1",
+            "_parent": {
+              "$ref": "assoc_uc_13"
+            },
+            "reference": {
+              "$ref": "act_admin"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_13_e2",
+            "_parent": {
+              "$ref": "assoc_uc_13"
+            },
+            "reference": {
+              "$ref": "uc_login"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_14",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_14_e1",
+            "_parent": {
+              "$ref": "assoc_uc_14"
+            },
+            "reference": {
+              "$ref": "act_admin"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_14_e2",
+            "_parent": {
+              "$ref": "assoc_uc_14"
+            },
+            "reference": {
+              "$ref": "uc_appt"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_15",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_15_e1",
+            "_parent": {
+              "$ref": "assoc_uc_15"
+            },
+            "reference": {
+              "$ref": "act_admin"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_15_e2",
+            "_parent": {
+              "$ref": "assoc_uc_15"
+            },
+            "reference": {
+              "$ref": "uc_doc"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_16",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_16_e1",
+            "_parent": {
+              "$ref": "assoc_uc_16"
+            },
+            "reference": {
+              "$ref": "act_admin"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_16_e2",
+            "_parent": {
+              "$ref": "assoc_uc_16"
+            },
+            "reference": {
+              "$ref": "uc_rx"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_17",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_17_e1",
+            "_parent": {
+              "$ref": "assoc_uc_17"
+            },
+            "reference": {
+              "$ref": "act_admin"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_17_e2",
+            "_parent": {
+              "$ref": "assoc_uc_17"
+            },
+            "reference": {
+              "$ref": "uc_bill"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_18",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_18_e1",
+            "_parent": {
+              "$ref": "assoc_uc_18"
+            },
+            "reference": {
+              "$ref": "act_admin"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_18_e2",
+            "_parent": {
+              "$ref": "assoc_uc_18"
+            },
+            "reference": {
+              "$ref": "uc_pharm"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_19",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_19_e1",
+            "_parent": {
+              "$ref": "assoc_uc_19"
+            },
+            "reference": {
+              "$ref": "act_admin"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_19_e2",
+            "_parent": {
+              "$ref": "assoc_uc_19"
+            },
+            "reference": {
+              "$ref": "uc_rep"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_20",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_20_e1",
+            "_parent": {
+              "$ref": "assoc_uc_20"
+            },
+            "reference": {
+              "$ref": "act_admin"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_20_e2",
+            "_parent": {
+              "$ref": "assoc_uc_20"
+            },
+            "reference": {
+              "$ref": "uc_users"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_21",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_21_e1",
+            "_parent": {
+              "$ref": "assoc_uc_21"
+            },
+            "reference": {
+              "$ref": "act_admin"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_21_e2",
+            "_parent": {
+              "$ref": "assoc_uc_21"
+            },
+            "reference": {
+              "$ref": "uc_settings"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_22",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_22_e1",
+            "_parent": {
+              "$ref": "assoc_uc_22"
+            },
+            "reference": {
+              "$ref": "act_accountant"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_22_e2",
+            "_parent": {
+              "$ref": "assoc_uc_22"
+            },
+            "reference": {
+              "$ref": "uc_bill"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_23",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_23_e1",
+            "_parent": {
+              "$ref": "assoc_uc_23"
+            },
+            "reference": {
+              "$ref": "act_accountant"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_23_e2",
+            "_parent": {
+              "$ref": "assoc_uc_23"
+            },
+            "reference": {
+              "$ref": "uc_pay"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "assoc_uc_24",
+          "_parent": {
+            "$ref": "model_uc_01"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_24_e1",
+            "_parent": {
+              "$ref": "assoc_uc_24"
+            },
+            "reference": {
+              "$ref": "act_accountant"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "assoc_uc_24_e2",
+            "_parent": {
+              "$ref": "assoc_uc_24"
+            },
+            "reference": {
+              "$ref": "uc_rep"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
